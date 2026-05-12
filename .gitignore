@@ -1,0 +1,35 @@
+# Entornos Virtuales
+venv/
+.venv/
+env/
+.env
+
+# Archivos compilados Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribución
+dist/
+build/
+*.egg-info/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Logs
+*.log
+
+# Entorno local
+.env
+.env.local
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Datos
+*.pdf
+data/
